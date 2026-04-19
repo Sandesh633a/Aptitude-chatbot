@@ -1,0 +1,17 @@
+TOPIC: Calendars
+
+FORMULAS:
+1. Ordinary year = 365 days = 52 weeks + 1 odd day.
+2. Leap year = 366 days = 52 weeks + 2 odd days (year divisible by 4, but century years divisible by 400).
+3. Number of odd days in 100 years = 5 (24 leap + 76 ordinary → 24×2 + 76 = 124 mod 7 = 5)
+4. 200 years = 10 odd days ≡ 3 odd days; 300 years = 15 odd days ≡ 1 odd day; 400 years = 0 odd days.
+5. Same date in next year: day advances by +1 (ordinary) or +2 (leap from Feb 29).
+6. Day of week for given date: find total odd days from reference (e.g., 01‑01‑0001 was Monday).
+7. Century code: 1600→0, 1700→5, 1800→3, 1900→1, 2000→0, etc.
+8. Month codes: Jan=0 (non‑leap) or 6 (leap), Feb=3 (non‑leap) or 1 (leap), Mar=3, Apr=6, May=1, Jun=4, Jul=6, Aug=2, Sep=5, Oct=0, Nov=3, Dec=5.
+9. Day = (Date + MonthCode + CenturyCode + Year + Year/4) mod 7 (for Julian calendar adjust).
+10. If Feb 29 lies in between, add 1 extra day for dates after Feb in leap year.
+
+KEY NOTES:
+- Century years not divisible by 400 are not leap years (e.g., 1900 is not leap).
+- The Gregorian calendar repeats every 400 years.

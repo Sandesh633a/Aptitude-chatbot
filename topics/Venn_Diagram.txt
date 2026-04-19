@@ -1,0 +1,17 @@
+TOPIC: Venn Diagram
+
+FORMULAS:
+1. n(A ∪ B) = n(A) + n(B) – n(A ∩ B)
+2. n(A ∪ B ∪ C) = n(A)+n(B)+n(C) – n(A∩B) – n(B∩C) – n(C∩A) + n(A∩B∩C)
+3. Only A = n(A) – n(A∩B) – n(A∩C) + n(A∩B∩C)
+4. Exactly one of A,B,C = Only A + Only B + Only C
+5. Exactly two of A,B,C = n(A∩B)+n(B∩C)+n(C∩A) – 3 n(A∩B∩C)
+6. At least one = n(A ∪ B ∪ C)
+7. None = Total – n(A ∪ B ∪ C)
+8. For two sets: only A = n(A) – n(A∩B); only B = n(B) – n(A∩B)
+9. For three sets, region count can be derived from given data.
+10. Max/min intersection problems: use inclusion‑exclusion and constraints.
+
+KEY NOTES:
+- Draw overlapping circles and label regions.
+- “Exactly one” excludes those in two or three sets.

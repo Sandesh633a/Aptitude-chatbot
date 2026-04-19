@@ -1,0 +1,17 @@
+TOPIC: Percentages
+
+FORMULAS:
+1. Percentage = (Part / Whole) × 100
+2. Increase % = (Increase / Original) × 100
+3. Decrease % = (Decrease / Original) × 100
+4. New value after increase = Original × (1 + p/100)
+5. New value after decrease = Original × (1 – p/100)
+6. Successive percentage change: net change = a + b + (a×b)/100 (for two changes a% and b%)
+7. Percentage of percentage: x% of y% = (x×y)/100 %
+8. If price increases by p%, consumption reduces by (p/(100+p))×100% to keep expenditure same.
+9. If price decreases by p%, consumption increases by (p/(100-p))×100% to keep expenditure same.
+10. Population formula: P_new = P_original × (1 ± r/100)^t
+
+KEY NOTES:
+- Percentages are always relative to a base. Identify the base correctly.
+- Use fraction equivalents for quick calculations: 33.33% = 1/3, 25% = 1/4, 20% = 1/5, etc.

@@ -1,0 +1,17 @@
+TOPIC: Blood Relations
+
+FORMULAS:
+1. Father's father → Grandfather; Mother's father → Maternal grandfather.
+2. Father's mother → Grandmother; Mother's mother → Maternal grandmother.
+3. Brother's son → Nephew; Sister's son → Nephew.
+4. Brother's daughter → Niece; Sister's daughter → Niece.
+5. Father's brother → Uncle; Mother's brother → Maternal uncle.
+6. Father's sister → Aunt; Mother's sister → Maternal aunt.
+7. Wife's brother → Brother-in-law; Husband's brother → Brother-in-law.
+8. Wife's sister → Sister-in-law; Husband's sister → Sister-in-law.
+9. Son's wife → Daughter-in-law; Daughter's husband → Son-in-law.
+10. Grandson's/granddaughter's relation: add “great‑” (e.g., great grandfather).
+
+KEY NOTES:
+- Always draw a family tree diagram to avoid confusion.
+- “Maternal” means mother’s side; “Paternal” means father’s side.

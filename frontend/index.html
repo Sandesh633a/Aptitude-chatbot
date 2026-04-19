@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aptitude Formulas Chatbot — Master Quantitative Aptitude</title>
+    <meta name="description" content="Interactive AI-powered chatbot to learn and practice aptitude formulas covering profit & loss, time & work, percentages, probability and 30+ topics." />
+    <meta name="keywords" content="aptitude formulas, quantitative aptitude, chatbot, math formulas, competitive exam preparation" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Dialogflow Messenger -->
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+
+    <!-- Dialogflow Chat Widget -->
+    <df-messenger
+      intent="WELCOME"
+      chat-title="Aptitude_formulas_chatbot"
+      agent-id="3738b694-9d5b-4548-9325-681dbfc017d2"
+      language-code="en"
+    ></df-messenger>
+  </body>
+</html>

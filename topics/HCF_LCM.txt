@@ -1,0 +1,17 @@
+TOPIC: HCF & LCM
+
+FORMULAS:
+1. Product of two numbers = HCF × LCM
+2. HCF of fractions = HCF(numerators) / LCM(denominators)
+3. LCM of fractions = LCM(numerators) / HCF(denominators)
+4. HCF of a set of numbers divides every number in the set.
+5. LCM of a set of numbers is divisible by every number in the set.
+6. For three numbers a,b,c: LCM(a,b,c) = LCM(LCM(a,b), c)
+7. For three numbers a,b,c: HCF(a,b,c) = HCF(HCF(a,b), c)
+8. If numbers are co-prime, their HCF = 1 and LCM = product of numbers.
+9. HCF of numbers = product of common prime factors with lowest powers.
+10. LCM of numbers = product of all prime factors with highest powers.
+
+KEY NOTES:
+- HCF is always ≤ any of the numbers; LCM is always ≥ any of the numbers.
+- HCF × LCM = product of numbers works only for two numbers.

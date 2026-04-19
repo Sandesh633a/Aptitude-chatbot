@@ -1,0 +1,18 @@
+TOPIC: Profit & Loss
+
+FORMULAS:
+1. Profit = SP – CP (if SP > CP)
+2. Loss = CP – SP (if CP > SP)
+3. Profit % = (Profit / CP) × 100
+4. Loss % = (Loss / CP) × 100
+5. SP when profit % given: SP = CP × (100 + P%)/100
+6. SP when loss % given: SP = CP × (100 – L%)/100
+7. CP when profit % given: CP = SP × 100/(100 + P%)
+8. CP when loss % given: CP = SP × 100/(100 – L%)
+9. Discount % = (Discount / Marked Price) × 100
+10. SP after discount = MP × (100 – D%)/100
+11. Two successive discounts: net discount = a + b – (a×b)/100
+
+KEY NOTES:
+- Profit/Loss percent is always calculated on Cost Price (except for discount which is on MP).
+- If SP of two items is same, one sold at P% profit and other at P% loss, overall loss = (P²/100)%.

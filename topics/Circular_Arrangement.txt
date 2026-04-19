@@ -1,0 +1,17 @@
+TOPIC: Circular Arrangement
+
+FORMULAS:
+1. Number of ways to arrange n distinct objects around a circle (rotations considered same) = (n-1)!
+2. If arrangements can be flipped (necklace problem) = (n-1)! / 2
+3. Number of ways to seat n people around a round table = (n-1)!
+4. When positions are numbered (like a round table with chairs numbered), then = n!
+5. Arrangements with restrictions (two persons always together): treat them as one block → (n-2)! × 2!
+6. Arrangements with two persons opposite each other: fix one person, then place opposite, then arrange others.
+7. For n men and n women alternating around circle: first seat men in (n-1)! ways, then women in n! ways.
+8. Number of distinct garlands (can be flipped) = (n-1)! / 2
+9. Number of ways to arrange n different beads on a necklace (flip & rotate) = (n-1)! / 2
+10. Seating with gap between two persons: use complementary counting.
+
+KEY NOTES:
+- In circular permutations, only relative order matters – one person is fixed to break symmetry.
+- For flippable arrangements (necklaces), divide by 2.

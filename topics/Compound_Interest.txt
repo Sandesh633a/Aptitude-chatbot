@@ -1,0 +1,17 @@
+TOPIC: Compound Interest
+
+FORMULAS:
+1. Amount (A) = P × (1 + R/100)^T
+2. Compound Interest (CI) = A – P = P × [(1 + R/100)^T – 1]
+3. When interest compounded half-yearly: A = P × (1 + R/(2×100))^(2T)
+4. When interest compounded quarterly: A = P × (1 + R/(4×100))^(4T)
+5. When interest compounded monthly: A = P × (1 + R/(12×100))^(12T)
+6. When rates are different for different years: A = P × (1 + R₁/100) × (1 + R₂/100) × ...
+7. CI for 2 years = P × [(1 + R/100)² – 1] = P × (2R/100 + R²/10000)
+8. CI for 3 years = P × [(1 + R/100)³ – 1]
+9. If time is fractional (e.g., 2.5 years), split: whole years + fraction (use simple for fraction).
+10. Difference between CI and SI for 2 years = P × (R/100)²
+
+KEY NOTES:
+- Compound interest grows exponentially – more than SI for same P,R,T.
+- For comparing rates, use effective annual rate: (1 + R/n)^n – 1.

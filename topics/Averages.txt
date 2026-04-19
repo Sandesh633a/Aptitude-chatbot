@@ -1,0 +1,17 @@
+TOPIC: Averages
+
+FORMULAS:
+1. Average = (Sum of all items) / (Number of items)
+2. Weighted average = (w₁x₁ + w₂x₂ + ...) / (w₁ + w₂ + ...)
+3. Average speed = Total distance / Total time
+4. If two groups have averages A₁ and A₂ with n₁ and n₂ items, combined average = (n₁A₁ + n₂A₂)/(n₁+n₂)
+5. When a value is replaced, new average = old average + (new value – old value)/n
+6. If each item is increased by k, average increases by k.
+7. If each item is multiplied by k, average multiplies by k.
+8. Sum of first n natural numbers = n(n+1)/2 → average = (n+1)/2
+9. Sum of first n even numbers = n(n+1) → average = n+1
+10. Sum of first n odd numbers = n² → average = n
+
+KEY NOTES:
+- Average lies between the smallest and largest value.
+- For consecutive numbers, average = (first+last)/2.

@@ -1,0 +1,17 @@
+TOPIC: Cubes & Dice
+
+FORMULAS:
+1. Total faces of a cube = 6.
+2. Opposite faces of a standard die sum to 7 (1↔6, 2↔5, 3↔4).
+3. Number of small cubes after cutting a larger cube of side n = n³.
+4. Number of cubes with 0 faces painted (interior) = (n-2)³ (if n≥2)
+5. Number of cubes with 1 face painted = 6 × (n-2)²
+6. Number of cubes with 2 faces painted = 12 × (n-2)
+7. Number of cubes with 3 faces painted = 8 (corners)
+8. For a cuboid of dimensions a×b×c: total small cubes = a×b×c; painted faces counts depend on layers.
+9. In a die, numbers on adjacent faces are never opposite.
+10. On a standard die, sum of numbers on opposite faces = 7.
+
+KEY NOTES:
+- For cubes painted on outside, the number of cubes with 3 faces painted is always 8 (corners).
+- For dice problems, note the orientation and net diagrams.

@@ -1,0 +1,17 @@
+TOPIC: Permutations & Combinations
+
+FORMULAS:
+1. Permutation (order matters): nPr = n! / (n – r)!
+2. Combination (order does not matter): nCr = n! / [r! (n – r)!]
+3. nPr = nCr × r!
+4. nC0 = nCn = 1; nC1 = n
+5. nCr = nC(n‑r)
+6. nCr + nC(r‑1) = (n+1)Cr (Pascal’s rule)
+7. Number of permutations of n objects with p identical of one type, q identical of another = n! / (p! q! ...)
+8. Number of ways to arrange n distinct objects in a circle = (n‑1)!
+9. Number of ways to select r items from n with repetition allowed = C(n+r‑1, r)
+10. Number of ways to distribute n distinct items into k distinct boxes = k^n
+
+KEY NOTES:
+- Permutation = arrangement (order important); Combination = selection (order irrelevant).
+- Use “AND” for multiplication, “OR” for addition of ways.

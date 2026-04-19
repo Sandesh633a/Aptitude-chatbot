@@ -1,0 +1,18 @@
+TOPIC: Clocks
+
+FORMULAS:
+1. Minute hand speed = 360° per 60 min = 6°/min
+2. Hour hand speed = 360° per 12 h = 30°/h = 0.5°/min
+3. Relative speed of minute hand w.r.t hour hand = 6 – 0.5 = 5.5°/min
+4. Angle between hands = |30H – 5.5M|, where H = hour (0–12), M = minutes.
+5. At H hours M minutes, hour hand position = 30H + 0.5M degrees from 12.
+6. Minute hand position = 6M degrees.
+7. Time when hands coincide between H and (H+1): M = (60/11) × H minutes.
+8. Time when hands are opposite (180° apart): M = (60/11) × (H ± 6) minutes.
+9. Time when hands are at right angle (90°): M = (60/11) × (H ± 3) minutes.
+10. Number of times hands coincide in 12 hours = 11 (including 12:00 but excluding duplicate at 12:00? Actually 11 times).
+11. Loss or gain of clock: if it gains x min per hour, actual time = shown time × (60/(60+x)).
+
+KEY NOTES:
+- Use 12‑hour format for formulas; for 24h convert to mod 12.
+- The 5.5° per minute relative speed is key for angle problems.

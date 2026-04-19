@@ -1,0 +1,17 @@
+TOPIC: Time, Speed, and Distance
+
+FORMULAS:
+1. Speed = Distance / Time; Distance = Speed × Time; Time = Distance / Speed
+2. Average speed = Total distance / Total time
+3. If half distance at speed v₁ and half at v₂, average speed = 2 v₁ v₂ / (v₁ + v₂)
+4. If time intervals are equal (same time at different speeds), average speed = (v₁ + v₂)/2
+5. Relative speed: Same direction → |v₁ – v₂|; Opposite direction → v₁ + v₂
+6. Time to cross each other (two trains) = (L₁ + L₂) / (v₁ + v₂) if opposite directions.
+7. Time to overtake (same direction) = (L₁ + L₂) / |v₁ – v₂|
+8. Boat in still water: speed upstream = u – v, downstream = u + v (u = boat, v = stream).
+9. Time for boat to go downstream & upstream: T = d/(u+v) + d/(u-v)
+10. If a man changes speed by Δv, time change Δt: use distance = v t = (v+Δv)(t – Δt) etc.
+
+KEY NOTES:
+- Convert units: km/h → m/s multiply by 5/18; m/s → km/h multiply by 18/5.
+- When two objects move towards each other, the distance between them reduces at relative speed.

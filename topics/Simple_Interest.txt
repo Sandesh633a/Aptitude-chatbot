@@ -1,0 +1,17 @@
+TOPIC: Simple Interest
+
+FORMULAS:
+1. Simple Interest (SI) = (P × R × T) / 100
+2. Amount (A) = P + SI = P × [1 + (R×T)/100]
+3. Principal when SI, R, T known: P = (SI × 100) / (R × T)
+4. Rate when SI, P, T known: R = (SI × 100) / (P × T)
+5. Time when SI, P, R known: T = (SI × 100) / (P × R)
+6. If rate changes over time: SI = P × (R₁T₁ + R₂T₂ + ...)/100
+7. If time is in months: T (in years) = months/12
+8. If time is in days: T = days/365 (ordinary) or /366 (leap year approximation)
+9. SI for multiple years is additive: total SI = sum of yearly interests.
+10. To double principal at simple interest: T = 100/R years.
+
+KEY NOTES:
+- Simple interest grows linearly with time – no compounding.
+- For same P,R,T, SI is same every year.

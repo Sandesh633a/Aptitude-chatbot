@@ -1,0 +1,17 @@
+TOPIC: Data Interpretation
+
+FORMULAS:
+1. Percentage = (part/whole)×100
+2. Ratio = part1/part2
+3. Average = sum/ count
+4. Growth rate = (new – old)/old × 100
+5. Compound annual growth rate (CAGR) = (final/initial)^(1/n) – 1
+6. Profit % = (profit/cost)×100
+7. Market share = (company sales / total sales)×100
+8. Index number = (current value / base value)×100
+9. Simple moving average = sum of last n values / n
+10. Weighted average for combined tables.
+
+KEY NOTES:
+- Read graphs carefully: axes, units, scale.
+- For pie charts, total angle = 360° corresponds to total value.

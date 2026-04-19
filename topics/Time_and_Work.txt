@@ -1,0 +1,17 @@
+TOPIC: Time & Work
+
+FORMULAS:
+1. Work = Rate × Time; Rate = 1/Time (if total work = 1 unit)
+2. If A takes x days, B takes y days, together they take = (xy)/(x+y) days.
+3. If A does a work in x days, work done in 1 day = 1/x.
+4. If A is twice as efficient as B, then time ratio A:B = 1:2.
+5. If A & B together finish in t days, and A alone in x days, then B alone = (xt)/(x-t) days.
+6. Work done by A, B, C together in 1 day = 1/x + 1/y + 1/z.
+7. If A works for a days, B for b days, total work = a/x + b/y.
+8. Alternate day work: pattern of days, find cycles.
+9. Pipes & cisterns: inlet pipe adds rate (positive), outlet pipe subtracts (negative).
+10. If one pipe fills in x hrs, another empties in y hrs (y > x), net fill rate = 1/x – 1/y.
+
+KEY NOTES:
+- Always assume total work = LCM of given times to avoid fractions.
+- For alternate work, treat a pair of days as one cycle.

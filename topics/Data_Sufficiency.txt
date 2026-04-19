@@ -1,0 +1,17 @@
+TOPIC: Data Sufficiency
+
+FORMULAS:
+1. Check if Statement (1) alone is sufficient.
+2. Check if Statement (2) alone is sufficient.
+3. Check if both together are sufficient but neither alone.
+4. If each alone sufficient → answer “each alone”.
+5. If both together still insufficient → answer “cannot be determined”.
+6. In quantitative problems, sufficiency means unique answer.
+7. For “what is the value of x?” – if multiple x possible, not sufficient.
+8. For “is x > y?” – if always true or always false, sufficient.
+9. For word problems, ensure all necessary data is present.
+10. Avoid bringing outside assumptions; use only given statements.
+
+KEY NOTES:
+- Do not solve fully; just check if answer can be uniquely determined.
+- Mark answer as: (A) only 1, (B) only 2, (C) both together, (D) each alone, (E) neither.

@@ -1,0 +1,17 @@
+TOPIC: Remainders
+
+FORMULAS:
+1. Dividend = Divisor × Quotient + Remainder (0 ≤ Remainder < Divisor)
+2. Remainder of sum: (a + b) mod m = [(a mod m) + (b mod m)] mod m
+3. Remainder of product: (a × b) mod m = [(a mod m) × (b mod m)] mod m
+4. Remainder of power: a^n mod m = (a mod m)^n mod m
+5. Fermat’s Little Theorem: a^(p-1) ≡ 1 (mod p) if p is prime and gcd(a,p)=1
+6. Euler’s Theorem: a^φ(n) ≡ 1 (mod n) if gcd(a,n)=1
+7. Chinese Remainder Theorem: simultaneous congruences can be solved by pairwise combination.
+8. Negative remainder concept: remainder r can be written as r − d (useful for simplification).
+9. Cyclicity of remainders for powers: pattern repeats every k steps.
+10. Wilson’s Theorem: (p-1)! ≡ -1 (mod p) for prime p.
+
+KEY NOTES:
+- Remainder always lies between 0 and divisor-1.
+- When dividing by 9, remainder is same as digit sum (digital root).

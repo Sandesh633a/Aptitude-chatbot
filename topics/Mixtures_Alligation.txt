@@ -1,0 +1,17 @@
+TOPIC: Mixtures & Alligation
+
+FORMULAS:
+1. Alligation rule: (Quantity of cheaper) / (Quantity of dearer) = (Cost of dearer – Mean cost) / (Mean cost – Cost of cheaper)
+2. Mean cost (weighted average) = (C₁Q₁ + C₂Q₂)/(Q₁+Q₂)
+3. To find ratio of two ingredients: use cross‑difference.
+4. Removal and replacement: After removing a fraction and replacing with pure, final concentration = initial × (1 – fraction)^n (for n operations).
+5. If a vessel contains x litres of milk and y litres of water, and z litres removed & replaced with water, new milk = x – (x/(x+y))×z.
+6. Mixture of two liquids: if two mixtures of different concentrations are mixed, final ratio = (M2 – M)/(M – M1) × (Q2/Q1) depending.
+7. Alligation for price: (cheaper quantity) : (dearer quantity) = (d – m) : (m – c)
+8. When two mixtures of same total volume but different concentrations are combined, use weighted average.
+9. Repeated replacement formula for milk: after n operations, milk left = initial × (1 – (removed volume/total volume))^n
+10. To get desired concentration by adding water, use alligation with water as 0% concentration.
+
+KEY NOTES:
+- Alligation is a fast method for weighted averages, not just for prices.
+- For removal & replacement, the fraction removed applies equally to both components.

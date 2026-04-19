@@ -1,0 +1,17 @@
+TOPIC: Logical Puzzles
+
+FORMULAS:
+1. Use truth tables for binary logical statements.
+2. If “A or B” is true, at least one is true.
+3. If “A and B” is true, both are true.
+4. If “A implies B” (A → B) is false only when A true and B false.
+5. Contrapositive: (A → B) ≡ (¬B → ¬A)
+6. De Morgan’s laws: ¬(A ∧ B) ≡ ¬A ∨ ¬B; ¬(A ∨ B) ≡ ¬A ∧ ¬B
+7. For “only if” statements: A only if B means A → B.
+8. For “unless” statements: A unless B ≡ A ∨ B (or A if not B).
+9. In puzzles with variables, use grid or elimination.
+10. Process of elimination: assign possibilities and remove contradictions.
+
+KEY NOTES:
+- Convert word statements into logical symbols (∧, ∨, ¬, →).
+- Start with definite facts and derive step by step.

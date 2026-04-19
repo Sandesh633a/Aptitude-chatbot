@@ -1,0 +1,17 @@
+TOPIC: Linear Arrangement
+
+FORMULAS:
+1. Number of ways to arrange n distinct objects in a row = n!
+2. If some objects are identical: n! / (p! q! r! ...)
+3. Arrangements with restrictions (e.g., A always at start): fix A, arrange remaining (n-1)!
+4. Two particular objects always together: treat them as one block → (n-1)! × 2!
+5. Two particular objects never together: total arrangements – arrangements with them together.
+6. Arrangements with gaps: first arrange others, then place restricted objects in gaps.
+7. Number of ways to arrange n objects in a circle (linear arrangement is a row): same as row if positions are numbered.
+8. Number of ways to arrange letters of a word = n! / (repetitions!)
+9. Arrangements with positions (e.g., men and women alternating): first fix one gender, then fill.
+10. Rank of a word in dictionary (linear order): count words starting with smaller letters.
+
+KEY NOTES:
+- Linear arrangement implies order matters; use factorial.
+- “Together” → treat as block; “not together” → use gap method or subtract.

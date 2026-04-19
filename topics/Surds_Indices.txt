@@ -1,0 +1,19 @@
+TOPIC: Surds & Indices
+
+FORMULAS:
+1. a^m × a^n = a^(m+n)
+2. a^m ÷ a^n = a^(m-n)
+3. (a^m)^n = a^(mn)
+4. a^(1/n) = n√a
+5. (ab)^m = a^m b^m
+6. (a/b)^m = a^m / b^m
+7. a^0 = 1 (a ≠ 0)
+8. a^(-m) = 1/a^m
+9. √a × √b = √(ab)
+10. √a / √b = √(a/b)
+11. Rationalisation: 1/(√a + √b) = (√a – √b)/(a – b)
+12. (a^m)^(1/n) = a^(m/n)
+
+KEY NOTES:
+- Surds are irrational roots; simplify by factoring out perfect squares.
+- Indices rules work for any real exponents.

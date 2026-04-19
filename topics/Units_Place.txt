@@ -1,0 +1,18 @@
+TOPIC: Units Place (Cube)
+
+FORMULAS:
+1. Unit digit of a perfect cube depends only on the unit digit of the original number.
+2. Cubes of numbers ending with 0 → unit digit 0
+3. Cubes ending with 1 → unit digit 1
+4. Cubes ending with 2 → unit digit 8
+5. Cubes ending with 3 → unit digit 7
+6. Cubes ending with 4 → unit digit 4
+7. Cubes ending with 5 → unit digit 5
+8. Cubes ending with 6 → unit digit 6
+9. Cubes ending with 7 → unit digit 3
+10. Cubes ending with 8 → unit digit 2
+11. Cubes ending with 9 → unit digit 9
+
+KEY NOTES:
+- The unit digit of a cube is the same as the unit digit of the original number for 0,1,4,5,6,9.
+- For numbers ending with 2,3,7,8, the cube's unit digit is complementary: 2→8, 3→7, 7→3, 8→2.

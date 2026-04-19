@@ -1,0 +1,17 @@
+TOPIC: Arithmetic Reasoning
+
+FORMULAS:
+1. Use basic arithmetic operations (+, –, ×, ÷) to form equations from word statements.
+2. For “twice the sum” → 2×(a+b); “half the difference” → (a-b)/2.
+3. For age problems: set up linear equations.
+4. For number puzzles: let digits be variables (tens place = 10x+y).
+5. For clock arithmetic (modulo) problems: (a+b) mod m, etc.
+6. For missing number series: look for arithmetic, geometric, or pattern of differences.
+7. For coded arithmetic: assign digits to letters (cryptarithmetic).
+8. For “find the next term”: check differences, ratios, squares, cubes.
+9. For odd‑one‑out: identify common property.
+10. For mathematical operations puzzles: work backwards from result.
+
+KEY NOTES:
+- Translate English statements into mathematical expressions carefully.
+- Use trial & error or substitution when multiple unknowns.

@@ -1,0 +1,17 @@
+TOPIC: Ratios & Proportions
+
+FORMULAS:
+1. Ratio a:b = a/b, where b ≠ 0.
+2. Proportion: a:b = c:d → a/b = c/d → ad = bc
+3. Mean proportion between a and b = √(ab)
+4. Third proportional to a and b = b²/a
+5. Fourth proportional to a,b,c = (b×c)/a
+6. If a/b = c/d = e/f = ... = k, then (a+c+e+...)/(b+d+f+...) = k
+7. Componendo: (a+b)/b = (c+d)/d
+8. Dividendo: (a-b)/b = (c-d)/d
+9. Componendo-Dividendo: (a+b)/(a-b) = (c+d)/(c-d)
+10. If two numbers are in ratio a:b and their sum is S, then numbers = (a/(a+b))×S and (b/(a+b))×S
+
+KEY NOTES:
+- Ratio has no units; it's a pure number.
+- In proportion, product of extremes = product of means.

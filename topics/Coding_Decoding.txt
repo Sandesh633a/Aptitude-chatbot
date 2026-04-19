@@ -1,0 +1,17 @@
+TOPIC: Coding & Decoding
+
+FORMULAS:
+1. Letter position sum: A=1, B=2, ..., Z=26.
+2. Opposite letter mapping: A↔Z (1↔26), B↔Y (2↔25), etc. (sum = 27)
+3. Forward shift coding: each letter moved by +k positions (Caesar cipher).
+4. Backward shift coding: each letter moved by -k positions.
+5. Reverse order coding: whole word reversed.
+6. Vowel/Consonant substitution: vowels replaced by fixed set, consonants by another.
+7. Number coding: each letter assigned a unique number (e.g., A=1, B=2) or based on position.
+8. Symbol coding: letters replaced by symbols based on pattern.
+9. Mixed coding: combination of shift, reverse, and substitution.
+10. Matrix coding: letters arranged in grid, coded by row & column numbers.
+
+KEY NOTES:
+- Always identify the pattern: shift, reverse, substitution, or a mix.
+- For opposite letters: new_position = 27 – old_position.

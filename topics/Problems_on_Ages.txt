@@ -1,0 +1,17 @@
+TOPIC: Problems on Ages
+
+FORMULAS:
+1. If present age of A is x, then age after t years = x + t; age t years ago = x – t.
+2. If ratio of ages at present is a:b, then actual ages = a×k and b×k (k = common factor).
+3. If ratio of ages was a:b, t years ago, and is c:d now, then equations: (a×k + t)/(b×k + t) = c/d
+4. Sum of ages of n people today = S. After t years, sum = S + n×t.
+5. Age difference between two persons remains constant over time.
+6. If A is twice as old as B, then A = 2B. If A is 3 years older than B, then A = B+3.
+7. Father’s age = Son’s age × m, after n years becomes p times → solve (mS + n)/(S + n) = p
+8. When ages are given in a fraction, use variables and set up linear equations.
+9. Product of ages = given, sum of ages = given → solve quadratic.
+10. Average age of family after inclusion/exclusion: new average = (old sum ± change)/new count.
+
+KEY NOTES:
+- The key is to set up equations using current ages as unknowns.
+- Age is always positive and usually integer.

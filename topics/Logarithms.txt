@@ -1,0 +1,18 @@
+TOPIC: Logarithms
+
+FORMULAS:
+1. logₐ (xy) = logₐ x + logₐ y
+2. logₐ (x/y) = logₐ x – logₐ y
+3. logₐ (x^m) = m logₐ x
+4. logₐ 1 = 0
+5. logₐ a = 1
+6. logₐ b = 1 / (log_b a) (change of base)
+7. logₐ (b) = log_c b / log_c a
+8. a^(logₐ x) = x
+9. logₐ (a^x) = x
+10. log (a ± b) cannot be simplified directly.
+11. If logₐ x = logₐ y, then x = y.
+
+KEY NOTES:
+- Base of log must be positive and ≠ 1; argument must be positive.
+- Common log: base 10; natural log: base e.
